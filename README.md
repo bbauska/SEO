@@ -1,12 +1,12 @@
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h1>SEO</h1>
+<h1 id="title">SEO</h1>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>Search Engine Optimization - SEO - YouTube and Google - how best to set search algorithms.</p>
 
 <h2>Try <a href="https://search.google.com/search-console/about">Google Search Console (GSC)</a></h2>
 <p>What it is: Search Console is a free search optimization tool from Google.</p>
 
-<p>Broadly, most website optimization tools fall into six main categories:</p>
+<h3 id="optimizationTools">Broadly, most website optimization tools fall into six main categories:</h3>
 <h3><ol type="1">
   <li>Page speed</li>
   <li>Search engine optimization (SEO)</li>
@@ -17,7 +17,7 @@
 </ol></h3>
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2>1. Web page speed tools</h2>
+<h2 id="OptTool01">1. Web page speed tools</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>A slow website can drive users away and hurt search rankings. Web page speed tools aren’t 
 going to fix your slow site on their own, but they will measure page speed and show you 
@@ -38,7 +38,7 @@ following recommendations like;</p>
   <li>Lighthouse</li>
 </ul>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2>2. Search engine optimization (SEO)</h2>
+<h2 id="OptTool02">2. Search engine optimization (SEO)</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>SEO helps you get more free website traffic from search engines like Google and Bing. 
 There are many website optimization tools in the SEO category that help you optimize your 
@@ -77,7 +77,7 @@ little of everything.</h3>
 <h3>Google Trends</h3>
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2>3. UX optimization tools</h2>
+<h2 id="OptTool03">3. UX optimization tools</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Great UX reduces friction and keeps visitors engaged. Many website optimization tools are designed specifically to track, analyze, and improve user behavior across your site.
 
@@ -97,7 +97,7 @@ UsabilityHub
 Adobe Analytics
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-4. CRO tools
+<h2 id="OptTool04">4. CRO tools</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 When done right, CRO increases the number of website visitors who become customers (or perform any desired action on your site).
 
@@ -132,7 +132,7 @@ Use Journey Analysis to see the paths users usually take to conversion and the p
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-5. Mobile optimization tools
+<h2 id="OptTool05">5. Mobile optimization tools</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 More people browse websites on mobile than desktop, so mobile-first optimization helps you ensure people view your site correctly on phones and tablets. Web elements like pop-ups, image-heavy pages, and tiny text can make your site difficult to navigate on mobile.
 
@@ -148,26 +148,37 @@ Mobile-Friendly Test
 WebPageTest
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-6. Accessibility tools
+<h2 id="OptTool06">6. Accessibility tools</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-An inclusive web experience isn’t optional—it’s a core part of UX. Accessibility-focused website optimization tools help you detect and fix issues that could prevent users with disabilities from navigating your site. Making your site accessible also contributes to better SEO and broader customer reach.
+An inclusive web experience isn’t optional—it’s a core part of UX. Accessibility-focused website 
+optimization tools help you detect and fix issues that could prevent users with disabilities from 
+navigating your site. Making your site accessible also contributes to better SEO and broader 
+customer reach.
 
 Popular accessibility optimization tools
+
 Check My Colours
 
 EqualWeb
 
 Functional Accessibility Evaluator
 
-Bonus type 7: a classic optimization tactic not to neglect 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="OptTool07">Bonus type 7: a classic optimization tactic not to neglect</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-So far, we’ve listed 30+ web optimization tools you can use right now to grow your website’s traffic and revenue. And there are thousands more where those came from. 
+So far, we’ve listed 30+ web optimization tools you can use right now to grow your website’s traffic 
+and revenue. And there are thousands more where those came from. 
 
-Whichever one you start with, don’t forget the one optimization tactic that’s so obvious that it’s chronically undervalued: speaking to your customers. 
+Whichever one you start with, don’t forget the one optimization tactic that’s so obvious that it’s 
+chronically undervalued: speaking to your customers. 
 
-While website optimization tools offer powerful data and insights, sometimes the best optimization tactic is the simplest: listening.
+While website optimization tools offer powerful data and insights, sometimes the best optimization 
+tactic is the simplest: listening.
 
-Even if you have the fastest website on the planet and rank high for your target keywords, no amount of speed or SEO ‘best practices’ is a substitute for asking users directly how they feel from time to time—otherwise known as collecting voice-of-customer (VoC) insights. 
+Even if you have the fastest website on the planet and rank high for your target keywords, no amount 
+of speed or SEO ‘best practices’ is a substitute for asking users directly how they feel from time 
+to time—otherwise known as collecting voice-of-customer (VoC) insights. 
 
 Try things like: 
 
@@ -175,28 +186,26 @@ Launching surveys to pop up on key pages, or at important moments in the custome
 
 Running 1-on-1 interviews to discuss pain points and moments of delight users experience on your site 
 
-Conducting user tests to understand how users complete simple tasks on your site, and hear about any unexpected complications they experience  
+Conducting user tests to understand how users complete simple tasks on your site, and hear about 
+any unexpected complications they experience  
 
-Once you’ve asked users what they expect from your website, and how they find the experience of navigating it, you can develop an optimization strategy that delivers exactly what they need.
+Once you’ve asked users what they expect from your website, and how they find the experience of 
+navigating it, you can develop an optimization strategy that delivers exactly what they need.
 
+What you can optimize: measure SEO performance, view keyword impressions and clicks, see your 
+backlinks, and check for crawling and speed errors
 
+How to use it: sign in with your Google account, verify site ownership, and wait for data to be 
+collected.
 
-
-
-
-
-
-What you can optimize: measure SEO performance, view keyword impressions and clicks, see your backlinks, and check for crawling and speed errors
-
-How to use it: sign in with your Google account, verify site ownership, and wait for data to be collected
-
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h1>Ways to Get More YouTube Subscribers</h1>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 <a href="https://backlinko.com/how-to-get-youtube-subscribers#powerplaylists">How to get YouTube Subscribers</a>
 
 Here's What We Learned About YouTube SEO
 <a href="https://backlinko.com/youtube-ranking-factors">YouTube Ranking Factors</a>
-
 
 Chrome is moving towards a new experience that allows users to choose to browse 
 without third-party cookies.
@@ -217,58 +226,49 @@ Reduce the spread of harmful misinformation and borderline material,
 Raise up authoritative sources for news and information, and 
 Reward trusted Creators.”
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-1. Publish Long Videos
+<h2 id="moreSubs01">1. Publish Long Videos</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 😵‍💫
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-2. Promote Videos In Your End Screen
+<h2 id="moreSubs02">2. Promote Videos In Your End Screen</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 😶‍🌫️
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-3. Use a Brand Watermark
+<h2 id="moreSubs03">3. Use a Brand Watermark</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 🙂‍↕️
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-4. Focus On Video Quality &amp; Consistency
+<h2 id="moreSubs04">4. Focus On Video Quality &amp; Consistency</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 🧑‍🦰
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-5. Reply To Every Comment
+<h2 id="moreSubs05">5. Reply To Every Comment</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 🧔‍♀️
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-6. Write a Compelling Channel Description
+<h2 id="moreSubs06">6. Write a Compelling Channel Description</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 🧑‍🏭
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-7. Identify the video that brought you the most subs last month:
+<h2 id="moreSubs07">7. Identify the video that brought you the most subs last month:</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 (This video is your “Subscriber Magnet”.)
 🧑‍🎨
@@ -278,10 +278,9 @@ Second, make a playlist that starts off with that video.
 🧑‍⚕️
 Finally, promote that video in a card.
 🧑‍🌾
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-8. Promote Your Channel
+<h2 id="moreSubs08">8. Promote Your Channel</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 blog post, podcast episode or Instagram
 👮‍♀️
@@ -294,19 +293,17 @@ channels.
 Website/Blog Integration: Embed your YouTube videos on your website or blog to further 
 promote your channel. 
 🧑‍🧑‍🧒
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-9. Optimize Your Channel Page
+<h2 id="moreSubs09">9. Optimize Your Channel Page</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Organized the videos so that my best content appeared at the top:
 
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-10. Ask People to Subscribe
+<h2 id="moreSubs10">10. Ask People to Subscribe</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 And NO don't just say "Make sure to subscribe to my channel" because nobody is gonna listen to that.
 
@@ -318,11 +315,8 @@ to your comment"
 If you do this and reply to just a few peoples' comments, other people will see this and 
 subscribe. The videos you do this on will have the highest subscriber to view ration.
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-11. First, collaborate with other YouTubers, it can extremely expose your channel to the 
-other YouTuber subscribers.
+<h2 id="moreSubs11">11. First, collaborate with other YouTubers, it can extremely expose your channel to the other YouTuber subscribers</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Second, use your other social media profiles and promote your YouTube channel there too.
@@ -334,10 +328,9 @@ on your own can take you a lot of time, so consider to buy YouTube subs. I can s
 I used GetFans service and that it was extremely helpful for me. It made my channel to 
 look more legit and helped me to gain more organic subscribers to my YouTube channel.
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-12. Use the Beta video upload mode.
+<h2 id="moreSubs12">12. Use the Beta video upload mode</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Link your videos to each other.
@@ -346,10 +339,8 @@ Share the link of your videos on other social media.
 
 Link your YouTube channel to other social media.
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-13. * 😀 FACTS
+<h2 id="moreSubs13">13. * 😀 FACTS</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 * 😛 GAMING
@@ -367,20 +358,15 @@ ________________________________________
 * 😰️ SKETCH VIDEOS ETC…
 
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-14. 🤯 Always research and then use write the Title for your videos. Search for a cool 
-title so that people will like to click on your videos.
+<h2 id="moreSubs14">14. 🤯 Always research and then use write the Title for your videos. Search for a cool title so that people will like to click on your videos</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 👽
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-15. 🤬 Comments appear to be an influential ranking factor. We found that a video’s 
-comment count strongly correlates with higher rankings.
+<h2 id="moreSubs15">15. 🤬 Comments appear to be an influential ranking factor. We found that a video’s comment count strongly correlates with higher rankings</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Longer videos significantly outperform shorter videos. The average length of a first 
@@ -390,10 +376,8 @@ We discovered that video views have a significant correlation with rankings.
 
 The number of shares a video generates is strongly tied to first page YouTube rankings.
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-16. Write an enticing meta description.
+<h2 id="moreSubs16">16. Write an enticing meta description</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important:  Although using keywords in your meta description isn’t a ranking 
@@ -401,123 +385,106 @@ factor anymore, organic click through rate is. And when Google searchers see a
 compelling meta description in the organic search results, they’re more likely to 
 click on your site.
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-17. Make your site work with mobile devices. 
+<h2 id="moreSubs17">17. Make your site work with mobile devices</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: In other words, your site should be mobile-optimized for Google 
 users and search engine crawlers. Google’s index is now “mobile-first”, which makes 
 mobile usability an absolute most for SEO.
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-18. My target keywords for this page are: SILUS GAMING WORLD &amp; SILUS SPIDER &amp; SILUS
+<h2 id="moreSubs18">18. My target keywords for this page are: SILUS GAMING WORLD &amp; SILUS SPIDER &amp; SILUS</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-19. Add your target keyword to your page’s URL. For example: mywebsite.com/my-keyword 
-or mywebsite.com/my-keyword-guide
+<h2 id="moreSubs19">19. Add your target keyword to your page’s URL. For example: mywebsite.com/my-keyword or mywebsite.com/my-keyword-guide</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: Google uses the terms in your URL to understand what your page is all about.
 bauska.org/Silus
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-20. Use your keyword once at the top of your page (ideally in the first 50-100 words).
+<h2 id="moreSubs20">20. Use your keyword once at the top of your page (ideally in the first 50-100 words)</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: Search engines put more weight on terms that appear in prominent 
 places on your page (like at the top).
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-21. Use your keyword in your page’s title tag. 
+<h2 id="moreSubs21">21. Use your keyword in your page’s title tag</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: From a Google SEO point of view, your title tag is the most 
 important place to include your keyword.
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-22. Use your keyword in an H1 and H2 Subheader.
+<h2 id="moreSubs22">22. Use your keyword in an H1 and H2 Subheader</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: This emphasizes to Google that your page is focused on that 
 keyword and topic. H tags aren’t a huge deal for rankings. But every little bit helps. 
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-23. Use keyword-rich image filenames and alt text. 
+<h2 id="moreSubs23">23. Use keyword-rich image filenames and alt text</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: Google uses images to understand the content of your page. And 
 descriptive file names and alt text helps them understand what your page is all about.
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-24. Add internal links to other pages on your site. I recommend including at least 5 
-internal links per page. 
+<h2 id="moreSubs24">24. Add internal links to other pages on your site. I recommend including at least 5 internal links per page</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: Internal links can help Google find, crawl and index more pages on 
 your site (and help them rank higher in the search results).
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-25. Add external links to other helpful websites and resources.
+<h2 id="moreSubs25">25. Add external links to other helpful websites and resources</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: External linking to related pages helps Google figure out your 
 page's topic. So I recommend adding lots of external links to pages that will help 
 your users learn more about something that you cover on your page.
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-26. Use synonyms and related terms.
+<h2 id="moreSubs26">26. Use synonyms and related terms</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: In other words: include variations of your target keyword on your 
 page. For example, if your main keyword is “kettlebell workout”, use variations like 
 “kettlebell exercises” and “easy kettlebell movements”.
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-27. Use structured data. 
+<h2 id="moreSubs27">27. Use structured data</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: Structured data (Schema) can help your site feature “Rich Snippets” 
 in the search results.
 
-________________________________________
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-28. Match search intent. Double check that your page is a 1:1 match for search intent. The 
+<h2 id="moreSubs28">28. Match search intent</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+Double check that your page is a 1:1 match for search intent. The 
 best way to do that? Check out Google’s first page for that keyword. If they’re all a 
 specific type of page (like a list post or ecommerce product page), you want your page to 
 be in-line with what’s already ranking.
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: If your page doesn’t satisfy search intent, your page most likely will 
 not rank for that keyword (even if you have lots of backlinks). It’s that important.
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-29. Decrease bounce rate. In other words: make your content “sticky” so that Google users 
-stay on your page...and don’t bounce back to the search results. 
+<h2 id="moreSubs29">29. Decrease bounce rate</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+In other words: make your content “sticky” so that Google users 
+stay on your page...and don’t bounce back to the search results. 
 
 Why It’s Important: Bounce rate probably isn’t a direct Google ranking factor. But it 
 might be. Especially if that bounce leads to “pogosticking”.
