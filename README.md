@@ -122,23 +122,38 @@ VWO
 
 AB Tasty
 
-📢 Pro tip: If you’re looking to boost your conversion rate, Contentsquare’s suite of tools combines quantitative data (what’s my conversion rate on this page?) and quantitative data (how are users behaving on this page in the moments before conversion?).
+📢 Pro tip: If you’re looking to boost your conversion rate, Contentsquare’s suite of tools combines 
+quantitative data (what’s my conversion rate on this page?) and quantitative data (how are users 
+behaving on this page in the moments before conversion?).
 
 For example, you could: 
 
-Use dashboards to monitor your conversion data. If you see that the conversions for a particular page have dropped, you might click through to watch session replays of users interacting with that page. If something on the page has changed—a UX issue has cropped up or a link has broken—you’ll be able to spot it immediately, fix it, and watch your conversion rate return to normal.   
+Use dashboards to monitor your conversion data. If you see that the conversions for a particular 
+page have dropped, you might click through to watch session replays of users interacting with that 
+page. If something on the page has changed—a UX issue has cropped up or a link has broken—you’ll 
+be able to spot it immediately, fix it, and watch your conversion rate return to normal.   
 
-Use Journey Analysis to see the paths users usually take to conversion and the pages they’re most likely to drop off of. This helps you identify the points in the customer journey that seem to be putting users off their conversion goals. If there’s a page with a particularly high drop-off rate, for example, you can click through to watch session replays of how users behave on it. You might discover they’re getting stuck with a broken CTA or confusing information—in other words, you may find that there’s a simple design fix that would boost your conversions.
+Use Journey Analysis to see the paths users usually take to conversion and the pages they’re most 
+likely to drop off of. This helps you identify the points in the customer journey that seem to be 
+putting users off their conversion goals. If there’s a page with a particularly high drop-off rate, 
+for example, you can click through to watch session replays of how users behave on it. You might 
+discover they’re getting stuck with a broken CTA or confusing information—in other words, you may 
+find that there’s a simple design fix that would boost your conversions.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="OptTool05">5. Mobile optimization tools</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-More people browse websites on mobile than desktop, so mobile-first optimization helps you ensure people view your site correctly on phones and tablets. Web elements like pop-ups, image-heavy pages, and tiny text can make your site difficult to navigate on mobile.
+More people browse websites on mobile than desktop, so mobile-first optimization helps you ensure 
+people view your site correctly on phones and tablets. Web elements like pop-ups, image-heavy pages, 
+and tiny text can make your site difficult to navigate on mobile.
 
-Of course, generalizations aren’t always helpful, so check your analytics data to find out what percentage of your users and customers browse on mobile devices and understand how important mobile optimization is to your business.
+Of course, generalizations aren’t always helpful, so check your analytics data to find out what 
+percentage of your users and customers browse on mobile devices and understand how important mobile 
+optimization is to your business.
 
-If you're using Contentsquare, for example, your dashboard gives you a breakdown of your site users’ devices.
+If you're using Contentsquare, for example, your dashboard gives you a breakdown of your site users’ 
+devices.
 
 Popular mobile website optimization tools
 Heap by Contentsquare
@@ -202,7 +217,8 @@ collected.
 <h1>Ways to Get More YouTube Subscribers</h1>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-<a href="https://backlinko.com/how-to-get-youtube-subscribers#powerplaylists">How to get YouTube Subscribers</a>
+<a href="https://backlinko.com/how-to-get-youtube-subscribers#powerplaylists">How to get YouTube 
+Subscribers</a>
 
 Here's What We Learned About YouTube SEO
 <a href="https://backlinko.com/youtube-ranking-factors">YouTube Ranking Factors</a>
@@ -238,13 +254,11 @@ Reward trusted Creators.”
 
 😶‍🌫️
 
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="moreSubs03">3. Use a Brand Watermark</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 🙂‍↕️
-
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="moreSubs04">4. Focus On Video Quality &amp; Consistency</h2>
@@ -252,20 +266,17 @@ Reward trusted Creators.”
 
 🧑‍🦰
 
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="moreSubs05">5. Reply To Every Comment</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 🧔‍♀️
 
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="moreSubs06">6. Write a Compelling Channel Description</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 🧑‍🏭
-
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="moreSubs07">7. Identify the video that brought you the most subs last month:</h2>
@@ -300,8 +311,6 @@ promote your channel.
 
 Organized the videos so that my best content appeared at the top:
 
-
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="moreSubs10">10. Ask People to Subscribe</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
@@ -316,18 +325,21 @@ If you do this and reply to just a few peoples' comments, other people will see 
 subscribe. The videos you do this on will have the highest subscriber to view ration.
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="moreSubs11">11. First, collaborate with other YouTubers, it can extremely expose your channel to the other YouTuber subscribers</h2>
+<h2 id="moreSubs11">11. First, collaborate with other YouTubers</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-Second, use your other social media profiles and promote your YouTube channel there too.
+It can extremely expose your channel to the other YouTuber subscribers
 
-Third, be consistent. Upload a video once a week. People love to see continuity. Also, 
-make sure your video is a high-quilty one. Make sure you have a good light and your 
+<h3>Second, use your other social media profiles and promote your YouTube channel there too</h3>
+
+<h3>Third, be consistent</h3>
+
+Upload a video once a week. People love to see continuity. 
+Also, make sure your video is a high-quilty one. Make sure you have a good light and your 
 video have a clear sound, no one want to see a non-quilty video. Gaining subscribers 
 on your own can take you a lot of time, so consider to buy YouTube subs. I can say that 
 I used GetFans service and that it was extremely helpful for me. It made my channel to 
 look more legit and helped me to gain more organic subscribers to my YouTube channel.
-
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="moreSubs12">12. Use the Beta video upload mode</h2>
@@ -360,14 +372,18 @@ Link your YouTube channel to other social media.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="moreSubs14">14. 🤯 Always research and then use write the Title for your videos. Search for a cool title so that people will like to click on your videos</h2>
+<h2 id="moreSubs14">14. 🤯 Always research and then use write the Title for your videos</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+Search for a cool title so that people will like to click on your videos.
 
 👽
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="moreSubs15">15. 🤬 Comments appear to be an influential ranking factor. We found that a video’s comment count strongly correlates with higher rankings</h2>
+<h2 id="moreSubs15">15. 🤬 Comments appear to be an influential ranking factor</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+We found that a video’s comment count strongly correlates with higher rankings.
 
 Longer videos significantly outperform shorter videos. The average length of a first 
 page YouTube video is 14 minutes, 50 seconds.
@@ -400,8 +416,10 @@ mobile usability an absolute most for SEO.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="moreSubs19">19. Add your target keyword to your page’s URL. For example: mywebsite.com/my-keyword or mywebsite.com/my-keyword-guide</h2>
+<h2 id="moreSubs19">19. Add your target keyword to your page’s URL</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+For example: mywebsite.com/my-keyword or mywebsite.com/my-keyword-guide.
 
 Why It’s Important: Google uses the terms in your URL to understand what your page is all about.
 bauska.org/Silus
@@ -437,8 +455,10 @@ descriptive file names and alt text helps them understand what your page is all 
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="moreSubs24">24. Add internal links to other pages on your site. I recommend including at least 5 internal links per page</h2>
+<h2 id="moreSubs24">24. Add internal links to other pages on your site</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+I recommend including at least 5 internal links per page.
 
 Why It’s Important: Internal links can help Google find, crawl and index more pages on 
 your site (and help them rank higher in the search results).
@@ -478,7 +498,6 @@ be in-line with what’s already ranking.
 Why It’s Important: If your page doesn’t satisfy search intent, your page most likely will 
 not rank for that keyword (even if you have lots of backlinks). It’s that important.
 
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="moreSubs29">29. Decrease bounce rate</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
@@ -489,24 +508,23 @@ stay on your page...and don’t bounce back to the search results.
 Why It’s Important: Bounce rate probably isn’t a direct Google ranking factor. But it 
 might be. Especially if that bounce leads to “pogosticking”.
 
-________________________________________
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="moreSubs30">30. Write a title tag that’s keyword optimized and engineered for clicks</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-30. Write a title tag that’s keyword optimized and engineered for clicks. The best way 
-to do this is to think of what you would want to click on if you were searching for your 
+The best way to do this is to think of what you would want to click on if you were searching for your 
 target keyword.
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Why It’s Important: Like I mentioned back in item #10 from this list, a high CTR can 
 boost your rankings. And your title tag is a BIG factor in what people use to decide 
 what to click on.
 
-________________________________________
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-31. Use "Power Playlists" where the title of that playlist is an outcome: For example, 
-"How to Get Higher Google Rankings".
+<h2 id="moreSubs31">31. Use "Power Playlists" where the title of that playlist is an outcome:</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+For example, "How to Get Higher Google Rankings".
 
 
 ________________________________________
