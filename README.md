@@ -1,6 +1,7 @@
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h1 id="title">SEO</h1>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2><a href="https://htmlcheatsheet.com/seo/">SEO Cheatsheet</a></h2>
 <p>Search Engine Optimization - SEO - YouTube and Google - how best to set search algorithms.</p>
 
 <h2>Try <a href="https://search.google.com/search-console/about">Google Search Console (GSC)</a></h2>
