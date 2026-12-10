@@ -9,30 +9,30 @@ A search engine results page or SERP is a page that shows up when a user enters 
 
 There are two types of Searches that appears in Search Engine Results Page (SERP):
 
-	- Paid Searches : Paid Searches generally appears to the top of SERPs. Paid searches are advertisements. Search engines will show ads close to organic search results. This is the primary way search engines make a profit.
+  - Paid Searches : Paid Searches generally appears to the top of SERPs. Paid searches are advertisements. Search engines will show ads close to organic search results. This is the primary way search engines make a profit.
 
-	- Organic Searches : Organic Searches are the unpaid sections in the search engine results page (SERP) that are determined based on the content’s relevance to the keyword query rather than because of Search Engine Marketing.
+  - Organic Searches : Organic Searches are the unpaid sections in the search engine results page (SERP) that are determined based on the content’s relevance to the keyword query rather than because of Search Engine Marketing.
 
 For example, if you visit a search engine like Google, you enter a search query, "Google Careers". The first page that appears on your screen as soon as you submit your search query to Google, that page is the Google Search Engine Results Page (SERP).
 
 Types of Search Queries in Search Engine Results Page (SERP)?
 There are majorly 3 types of Search Queries on Search Engine Results Pages (SERP):
 
-	1) Informational Queries:
-	Information queries in SERP (Search Engine Results Page) refer to search queries made by users with the intent of seeking information or knowledge on a particular topic. When individuals perform informational queries, they are usually looking for answers, explanations, or details about a specific subject.
+  1) Informational Queries:
+  Information queries in SERP (Search Engine Results Page) refer to search queries made by users with the intent of seeking information or knowledge on a particular topic. When individuals perform informational queries, they are usually looking for answers, explanations, or details about a specific subject.
 
   - ### Example: "How does photosynthesis work?"
   - ### Purpose: To get information or learn about a specific topic.
   - ### Explanation: When you have a question or want to learn about something, you use informational queries. In this case, you're looking 
     for information about  photosynthesis, maybe for a school project or just out of curiosity.
 	
-	2) Navigational Queries:Navigational queries in the context of a SERP (Search Engine Results Page) refer to search queries made by users with the specific intent of finding a particular website or web page.
+  2) Navigational Queries:Navigational queries in the context of a SERP (Search Engine Results Page) refer to search queries made by users with the specific intent of finding a particular website or web page.
 
 	- ### Example: "geeksforgeeks login"
 	- ### Purpose: To find a specific website or webpage.
 	- ### Explanation: Navigational queries are used when you want to go to a specific website or page. In this example, you're trying to find the login page for Facebook. You already know the website you want to visit.
 	
-	3) Transactional Queries:
+  3) Transactional Queries:
 	Transactional queries in the context of a SERP (Search Engine Results Page) refer to search queries made by users with the intent of completing a specific transaction or online activity. Unlike informational queries that seek knowledge or navigational queries aimed at finding a particular website, transactional queries involve user actions such as making a purchase, signing up for a service, or engaging in some form of online transaction.
 
 	- ### Example: "Buy geeksforgeeks courses"
@@ -65,4 +65,21 @@ To improve your website's visibility and ranking in Google SERPs, you can follow
 
 
 ## Top 10 Keyword Research Tools for SEO in 2025 (FREE and PAID)
+
+### Table of Content
+
+  * 10 Best Free Keyword Research Tools for SEO - https://www.geeksforgeeks.org/blogs/keyword-research-tools/#best-free-keyword-research-tools-for-seo
+  * Moz - https://www.geeksforgeeks.org/blogs/keyword-research-tools/#moz
+  * Ahrefs - https://www.geeksforgeeks.org/blogs/keyword-research-tools/#1-searchvolumeio
+  * Soovle - https://www.geeksforgeeks.org/blogs/keyword-research-tools/#2-soovle
+  * AnswerThePublic - https://www.geeksforgeeks.org/blogs/keyword-research-tools/#3-answerthepublic
+  * Google Keyword Planner (Web) - https://www.geeksforgeeks.org/blogs/keyword-research-tools/#4-google-keyword-planner-web
+  * Google Trends - https://www.geeksforgeeks.org/blogs/keyword-research-tools/#5-google-trends
+  * Seed Keywords - https://www.geeksforgeeks.org/blogs/keyword-research-tools/#6-seed-keywords
+  * Wordtracker Scout - https://www.geeksforgeeks.org/blogs/keyword-research-tools/#best-paid-keyword-research-tool-for-seo
+  * SEMrush - https://www.geeksforgeeks.org/blogs/keyword-research-tools/#2-ubersuggest
+  * KeywordTool.io - https://www.geeksforgeeks.org/blogs/keyword-research-tools/#9-keywordtoolio
+
+Also Check: SEO Keywords: A Complete Reference
+https://www.geeksforgeeks.org/techtips/seo-keywords/
 
